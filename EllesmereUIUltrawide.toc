@@ -1,0 +1,12 @@
+## Interface: 120000, 120001, 120005, 120007, 120100, 120105, 120107, 16001
+## Title: |cff0cd29fEllesmereUI|r Ultrawide
+## Category: |cff0cd29fEllesmere|rUI
+## Group: EllesmereUI
+## Notes: Keeps the EllesmereUI layout inside a centered 16:9 (or custom) area on ultrawide screens, like ElvUI's ultrawide support. /euiuw
+## Author: alperunal
+## Version: 1.0.0
+## Dependencies: EllesmereUI
+## SavedVariables: EllesmereUIUltrawideDB
+## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
+
+EllesmereUIUltrawide.lua
