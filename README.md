@@ -6,9 +6,15 @@ On a 21:9 or 32:9 screen, EllesmereUI spreads across the full width of the monit
 
 > This is an unofficial companion addon. It is not made by or affiliated with the EllesmereUI or ElvUI authors.
 
-![EllesmereUI Unlock Mode on a 32:9 monitor: the grid and every element sit inside the centered play area, and the sides are dimmed](docs/unlock-mode.webp)
+![EllesmereUI Unlock Mode on retail on a 32:9 monitor: the grid and the layout sit inside the centered play area, and the sides are dimmed](docs/unlock-mode-retail.webp)
 
-*Unlock Mode on a 32:9 monitor. Every element sits inside the centered play area, and the sides are dimmed.*
+*Retail, Unlock Mode on a 32:9 monitor. The layout sits inside the centered play area, and the sides are dimmed.*
+
+![EllesmereUI Unlock Mode on WoW Forever on a 32:9 monitor](docs/unlock-mode.webp)
+
+*The same on WoW Forever.*
+
+Works on **retail** and on **WoW Forever**, which uses the same client version range as EllesmereUI.
 
 ## Features
 
@@ -90,6 +96,7 @@ local active, left, width = EllesmereUI.GetUltrawideArea()
 
 - **Chat window**: the addon doesn't move it. EllesmereUI's chat keeps its own guard that puts chat back at its saved spot, so moving it from outside causes a tug of war. Drag chat into the area once in Unlock Mode and it stays there.
 - **Blizzard frames EllesmereUI doesn't place**: the default tooltip spot, error messages, alerts and similar frames still use the full screen.
+- **Micro Menu and Bag Bar on retail**: EllesmereUI only controls whether these show. Blizzard's Edit Mode decides where they go, so the addon can't move them. Move them into the play area once in Blizzard's Edit Mode (Esc → Edit Mode).
 - **Elements placed directly by modules**: an EllesmereUI module that places a frame itself, without going through the shared helper, isn't kept inside the area. Position it once in Unlock Mode.
 - **Grid trimming** finds EllesmereUI's private grid frame by its internal field names. If an EllesmereUI update renames them, the grid goes back to full screen. Everything else keeps working.
 
